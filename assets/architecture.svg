@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Shortstaller — schéma d&#x27;exécution">
+<rect width="1280" height="720" fill="#FFF8E7"/>
+<text x="64" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#1C1917">Shortstaller — schéma d&#x27;exécution</text>
+<rect x="48" y="180" width="220" height="200" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+<text x="158.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1C1917">Root ?</text>
+<text x="158.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">id -u = 0</text>
+<text x="158.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">sinon : message</text>
+<text x="158.0" y="310" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">et arrêt</text>
+<path d="M274 280.0 H306" stroke="#F97316" stroke-width="5" fill="none"/><path d="M306 271.0 L318 280.0 L306 289.0 Z" fill="#F97316"/>
+<rect x="320" y="180" width="240" height="200" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+<text x="440.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1C1917">apt + nala</text>
+<text x="440.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">paquets système</text>
+<text x="440.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">docker, nmap,</text>
+<text x="440.0" y="310" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">gdb, cargo…</text>
+<path d="M566 280.0 H598" stroke="#F97316" stroke-width="5" fill="none"/><path d="M598 271.0 L610 280.0 L598 289.0 Z" fill="#F97316"/>
+<rect x="612" y="110" width="270" height="160" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+<text x="747.0" y="154" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1C1917">Téléchargements</text>
+<text x="747.0" y="192" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">Burp, PEASS,</text>
+<text x="747.0" y="216" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">SecLists, rockyou,</text>
+<text x="747.0" y="240" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">eza, peda, impacket</text>
+<rect x="612" y="340" width="270" height="160" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+<text x="747.0" y="384" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1C1917">Config locale</text>
+<text x="747.0" y="422" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">~/linpeas, ~/tools</text>
+<text x="747.0" y="446" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">aliases, .gdbinit</text>
+<text x="747.0" y="470" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">PATH impacket</text>
+<path d="M888 420.0 H920" stroke="#F97316" stroke-width="5" fill="none"/><path d="M920 411.0 L932 420.0 L920 429.0 Z" fill="#F97316"/>
+<rect x="934" y="180" width="298" height="200" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+<text x="1083.0" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1C1917">Docker</text>
+<text x="1083.0" y="262" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">pull ubuntu</text>
+<text x="1083.0" y="286" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="17" fill="#1C1917" opacity="0.78">pull debian</text>
+<text x="64" y="676" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#1C1917" opacity="0.75">Aucun set -e : une étape en échec n&#x27;arrête pas le script. Réexécution = doublons d&#x27;alias, mkdir en erreur.</text></svg>

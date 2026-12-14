@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Shortstaller">
+<rect width="1280" height="640" fill="#FFF8E7"/>
+<g stroke="#F97316" stroke-width="26" opacity="0.16"><path d="M-40 640 L420 0"/><path d="M180 640 L640 0"/><path d="M1060 640 L1280 300"/></g>
+<g transform="translate(880,150)">
+<rect x="0" y="90" width="300" height="210" rx="24" fill="#1C1917"/>
+<rect x="0" y="90" width="300" height="54" rx="24" fill="#F97316"/>
+<path d="M95 90 V55 a55 38 0 0 1 110 0 V90" fill="none" stroke="#0F766E" stroke-width="20"/>
+<rect x="118" y="165" width="64" height="48" rx="10" fill="#FFF8E7"/>
+<path d="M158 150 L128 205 h26 L140 250 L185 190 h-28 Z" fill="#FACC15" stroke="#1C1917" stroke-width="4"/>
+<g stroke="#FFF8E7" stroke-width="9" stroke-linecap="round"><path d="M36 250 l18 18 l34 -38"/><path d="M212 250 l18 18 l34 -38"/></g></g>
+<text x="90" y="240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="96" font-weight="800" fill="#1C1917">Shortstaller</text>
+<text x="94" y="310" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#44403C">Bootstrap pentest Linux en un script Bash</text>
+<text x="94" y="364" font-family="Consolas,Menlo,monospace" font-size="24" fill="#0F766E">nala · Burp · Metasploit · PEASS · wordlists · eza</text>
+<rect x="94" y="424" width="640" height="54" rx="27" fill="#1C1917"/>
+<text x="414" y="459" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#FACC15">root requis · non idempotent · relire avant d'exécuter</text>
+</svg>
